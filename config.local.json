@@ -1,0 +1,6 @@
+{
+  "apiUrl": "https://api.deepseek.com/chat/completions",
+  "model": "deepseek-flash",
+  "apiKey": "sk-83cf1a6cb6034acd9f24c790bf98a143",
+  "token": "5424a1d3fc1799c1e50a2b9b88bd8a1faebcb902f38bd8e2"
+}

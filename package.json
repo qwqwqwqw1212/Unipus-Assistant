@@ -1,0 +1,17 @@
+{
+  "name": "unipus-assistant",
+  "version": "0.4.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "doctor": "node app/cli.mjs doctor",
+    "start": "node app/server.mjs",
+    "test": "node tests/choice-adapter.mjs && node tests/identity.mjs && node tests/solve.mjs && node tests/config.mjs && node tests/bridge.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.65.1"
+  }
+}
