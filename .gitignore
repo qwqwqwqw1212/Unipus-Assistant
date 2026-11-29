@@ -1,0 +1,9 @@
+node_modules/
+runtime/
+models/
+data/
+archive/
+.env
+config.local.json
+*.local.ps1
+__pycache__/
